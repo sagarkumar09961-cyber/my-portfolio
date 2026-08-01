@@ -1,0 +1,332 @@
+html{
+    scroll-behavior: smooth;
+}
+body {
+    background-color: lightblue;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: darkblue;
+    font-size: 50px;
+
+}
+
+p {
+    color: green;
+    font-size: 25px;
+
+}
+
+button {
+    background-color: blue;
+    color: white;
+    font-size: 20px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+}
+
+.about {
+    background: white;
+    margin: 30px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+.about h2 {
+    color: blue;
+}
+
+.about p {
+    font-size: 18px;
+}
+
+nav {
+    background: #222;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: white;
+
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #0d6efd, #00c6ff);
+    color: white;
+}
+
+.hero h1 {
+    color: white;
+    font-size: 60px;
+    margin-bottom: 20px;
+
+}
+
+.hero p {
+    color: white;
+    font-size: 25px;
+}
+
+.hero button {
+    margin: 10px;
+}
+
+.skills {
+    text-align: center;
+    padding: 50px;
+    background: #f4f4f4;
+}
+
+.card {
+    width: 220px;
+    display: inline-block;
+    margin: 15px;
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    font-size: 24px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    background: #0d6efd;
+    color: white;
+}
+
+.contact {
+    text-align: center;
+    padding: 60px;
+    background: #222;
+    color: white;
+}
+
+.contact h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.contact p {
+    color: white;
+    font-size: 20px;
+}
+
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+
+}
+
+footer p {
+    color: white;
+    margin: 0;
+}
+
+.projects {
+    width: 80%;
+    margin: 50px auto;
+    text-align: center;
+
+}
+
+.projects h2 {
+    font-size: 35px;
+    color: #222;
+    margin-bottom: 30px;
+}
+
+.project-card {
+    background: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: scale(1.05);
+}
+
+.project-card h3 {
+    color: #0d6efd;
+}
+
+.project-card p {
+    color: #555;
+}
+
+.hero {
+    animation: fadeIn 2s ease;
+}
+
+.about {
+    animation: fadeIn 2.5s ease;
+}
+
+.projects {
+    animation: fadeIn 3s ease;
+}
+
+.contact {
+    animation: fadeIn 3.5s ease;
+}
+
+&copy keframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.profile {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 5px solid white;
+    object-fit: cover;
+    margin-bottom: 20px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+}
+
+.social {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.social a {
+    text-decoration: none;
+    margin: 10px;
+    font-size: 20px;
+    color: #0d6efd;
+    font-weight: bold;
+}
+
+.social a:hover {
+    color: red;
+}
+.dark{
+    background-color: #111;
+    color: white;
+}
+.dark nav{
+    background: #000;
+}
+.dark h1,
+.dark h2,
+.dark h3,
+.dark p{
+    color: white;
+}
+.dark .card,
+.dark .project-card,
+.dark .about,
+.dark .contact{
+    background: #222;
+    color: white;
+}
+.dark-btn{
+    position: fixed;
+    top: 15px;
+    right: 13px;
+    padding: 6px 12px;
+    font-size: 13px;
+    border: none;
+    border-radius: 8px;
+    background: #0d6efd;
+    color: white;
+    cursor: pointer;
+    width: 120px;
+    height: 40px;
+}
+.dark-btn:hover{
+    background: #084298;
+}
+nav{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+nav{
+    position: sticky;
+    top: 0;
+    background: #111;
+    padding: 15px;
+    z-index: 1000;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-size: 20px;
+    font-weight: bold;
+    display: inline-block;
+}
+nav a:hover{
+    color: yellow !important;
+    transition: 0.3s;
+}
+.projects{
+    padding: 50px;
+}
+.project-card{
+    background: white;
+    width: 300px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px 
+    rgba(0, 0, 0, 0.2);
+    transition: 0.3s;
+}
+.project-card:hover{
+    transform: scale(1.05);
+}
+.project-card button{
+    display: inline-block;
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+project-card button{
+    display: inline-block;
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.project-card button:hover{
+    background: #0056b3;
+}
